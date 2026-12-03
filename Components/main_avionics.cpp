@@ -18,7 +18,6 @@ namespace Driver
 {
   UARTDriver usart3(USART3); //my board
 
-
 } // sends and receives data through TX (transmit) and RX (receive) signals
 //USB-C through ST-LINK --> reuse UARTDriver code
 

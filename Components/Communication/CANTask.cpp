@@ -91,6 +91,7 @@ void CANBusTask::Run(void * pvParams)
 {
 
     while (1) {
+    	SOAR_PRINT("Print this");
     	if (currentMode == SEB_DAUGHTER) {
     		dau->CheckCANCommands();
 			if(dau->GetCurrentState() == dau->READY) {
